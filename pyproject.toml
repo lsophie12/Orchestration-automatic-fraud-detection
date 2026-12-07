@@ -1,0 +1,40 @@
+[project]
+name = "orchestration-automatic-fraud-detection"
+version = "0.1.0"
+description = "orchestration-automatic-fraud-detection"
+#readme = "README.md"
+authors = [
+    { name = "Sophie" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+orchestration-automatic-fraud-detection = "orchestration_automatic_fraud_detection:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+eda = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "seaborn>=0.13.2",
+]
+train = [
+    "mlflow>=3.18.0",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "scikit-learn>=1.9.1",
+    "xgboost>=3.4.1",
+]
+api = [
+    "fastapi>=0.115.0",
+    "mlflow>=3.18.0",
+    "pandas>=3.1.1",
+    "xgboost>=3.4.1",
+    "uvicorn[standard]>=0.34.0",
+]
