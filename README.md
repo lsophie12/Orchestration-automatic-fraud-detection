@@ -248,12 +248,12 @@ docker compose exec airflow-worker airflow dags list
 
 Le modèle utilise son seuil optimisé pour calculer `is_fraud`. Le pipeline peut également utiliser un seuil d'alerte métier et un seuil critique pour les notifications et le rapport quotidien.
 
-- seuil d'alerte : probabilité à partir de laquelle un e-mail est envoyé ; il est fixé à **5 % pour la démonstration** afin de faciliter l'observation d'une alerte ;
+- seuil d'alerte : probabilité à partir de laquelle un e-mail est envoyé ; il est fixé à **50 %** ;
 - seuil critique : niveau utilisé pour compter une transaction critique et son montant dans le rapport.
 
 Ces seuils sont indépendants du seuil de classification appris par le modèle.
 
-> **Remarque :** le seuil d'alerte de 5 % est un choix de démonstration. Il devra
+> **Remarque :** le seuil d'alerte de 50 % est un choix de démonstration. Il devra
 > être adapté avant une utilisation réelle, en fonction du coût des faux positifs,
 > du coût des fraudes non détectées et des performances observées sur de nouvelles
 > données.

@@ -14,7 +14,7 @@ from airflow.providers.postgres.hooks.postgres import PostgresHook
 SOURCE_URL = "https://sdacelo-real-time-fraud-detection.hf.space/current-transactions"
 PREDICTION_URL = "http://api:8000/predict"
 POSTGRES_CONN_ID = "fraud_db"
-FRAUD_ALERT_THRESHOLD = 0.05
+FRAUD_ALERT_THRESHOLD = 0.50
 FRAUD_CRITICAL_THRESHOLD = 0.95
 
 
