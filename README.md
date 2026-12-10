@@ -16,6 +16,8 @@ Les données historiques servent à entraîner le modèle. Les transactions réc
 
 ## 2. Architecture
 
+<img width="1136" height="596" alt="image" src="https://github.com/user-attachments/assets/7388ad63-6c5f-4544-b68a-b8b3493350fe" />
+
 ```text
 data/fraudTest.csv
         |
